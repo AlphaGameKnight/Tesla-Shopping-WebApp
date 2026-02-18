@@ -1,0 +1,15 @@
+[
+  {
+    "imageUrl": "https://example.com/tesla.jpg",
+    "year": 2020,
+    "model": "Model 3",
+    "trim": "Performance",
+    "price": 38900,
+    "mileage": 15000,
+    "location": "Orlando, FL",
+    "source": "Seed",
+    "url": "https://example.com",
+    "postedDate": "2024-01-01T00:00:00Z",
+    "matchedKeywords": ["performance", "2020", "model 3"]
+  }
+]
